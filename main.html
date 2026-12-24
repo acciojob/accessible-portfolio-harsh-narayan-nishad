@@ -1,16 +1,31 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <h1 role="heading" aria-level="1">Harsh's Portfolio</h1>
 
+  <nav role="navigation" aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+  </nav>
+
+  <img role="img" src="https://placehold.co/150"
+       alt="Profile picture of Harsh">
+
+  <p id="about">I am a full-stack developer who builds accessible,
+  user-friendly web applications.</p>
+
+  <ul role="list" id="skills" aria-label="Skills">
+    <li role="listitem">Java Spring Boot</li>
+    <li role="listitem">React</li>
+    <li role="listitem">TypeScript</li>
+  </ul>
+
+  <script type="text/javascript" src="./script.js"></script>
 </body>
-
 </html>
